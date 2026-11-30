@@ -1,0 +1,50 @@
+{
+  "name": "Theme Parks",
+  "description": "Discover rides, attractions, and entertainment.",
+  "destinations": [
+    {
+      "name": "Walt Disney World",
+      "description": "Walt Disney World is a large theme park resort located in Florida.\n            Visitors can experience rides, themed attractions, entertainment,\n            restaurants, and character experiences.",
+      "location": "Orlando, Florida",
+      "activities": [
+        "Explore the different theme parks.",
+        "Experience rides and attractions.",
+        "Watch shows, parades, and entertainment."
+      ],
+      "bestTime": "Spring and fall can be good times to visit because temperatures\n            may be more comfortable than during the summer."
+    },
+    {
+      "name": "Universal Orlando Resort",
+      "description": "Universal Orlando Resort is a theme park destination featuring\n            rides, themed areas, entertainment, restaurants, and attractions\n            based on popular movies and characters.",
+      "location": "Orlando, Florida",
+      "activities": [
+        "Experience roller coasters and thrill rides.",
+        "Explore themed areas throughout the resort.",
+        "Watch live shows and entertainment."
+      ],
+      "bestTime": "Spring and fall can offer comfortable weather for exploring\n            the parks."
+    },
+    {
+      "name": "Dollywood",
+      "description": "Dollywood is a theme park featuring roller coasters, family\n            attractions, live entertainment, food, and seasonal events.",
+      "location": "Pigeon Forge, Tennessee",
+      "activities": [
+        "Ride roller coasters and other attractions.",
+        "Watch live music and entertainment.",
+        "Try food throughout the park."
+      ],
+      "bestTime": "Spring and fall are popular times to visit because of the\n            comfortable weather and seasonal scenery."
+    },
+    {
+      "name": "Six Flags Over Texas",
+      "description": "Six Flags Over Texas is a theme park featuring roller coasters,\n            thrill rides, family attractions, entertainment, and food.",
+      "location": "Arlington, Texas",
+      "activities": [
+        "Ride roller coasters.",
+        "Explore family attractions.",
+        "Watch shows and entertainment."
+      ],
+      "bestTime": "Spring and fall can provide more comfortable temperatures\n            for spending the day outdoors."
+    }
+  ]
+}

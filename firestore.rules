@@ -1,0 +1,8 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  match /parkCategories/{category} { allow read: if request.auth != null; allow write: if false; }
+  match /users/{uid}/savedParks/{park} { allow read, write: if request.auth != null && request.auth.uid == uid; }
+  match /users/{uid}/suggestions/{suggestion} { allow read: if request.auth != null && request.auth.uid == uid; allow create: if request.auth != null && request.auth.uid == uid && request.resource.data.email == request.auth.token.email; }
+ }
+}

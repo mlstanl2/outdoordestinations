@@ -1,0 +1,50 @@
+{
+  "name": "Wildlife Parks",
+  "description": "Learn about animals and outdoor habitats.",
+  "destinations": [
+    {
+      "name": "San Diego Zoo Safari Park",
+      "description": "San Diego Zoo Safari Park is a wildlife destination where\n            visitors can see animals and explore large outdoor habitats.",
+      "location": "Escondido, California",
+      "activities": [
+        "See animals throughout the park.",
+        "Explore the wildlife habitats.",
+        "Learn about wildlife conservation."
+      ],
+      "bestTime": "Spring and fall can provide comfortable weather for\n            exploring the outdoor areas."
+    },
+    {
+      "name": "Disney's Animal Kingdom",
+      "description": "Disney's Animal Kingdom combines wildlife experiences with\n            rides, themed attractions, entertainment, and animal exhibits.",
+      "location": "Orlando, Florida",
+      "activities": [
+        "See animals and wildlife exhibits.",
+        "Experience rides and attractions.",
+        "Explore the themed areas of the park."
+      ],
+      "bestTime": "Spring and fall can provide more comfortable temperatures\n            for exploring the park."
+    },
+    {
+      "name": "Yellowstone Bear World",
+      "description": "Yellowstone Bear World is a wildlife attraction where visitors\n            can observe bears and other North American wildlife.",
+      "location": "Rexburg, Idaho",
+      "activities": [
+        "Observe bears and other wildlife.",
+        "Explore the wildlife areas.",
+        "Learn more about North American animals."
+      ],
+      "bestTime": "Late spring and summer provide warmer weather for visiting\n            the outdoor attraction."
+    },
+    {
+      "name": "Lion Country Safari",
+      "description": "Lion Country Safari is a wildlife park where visitors can\n            observe a variety of animals and explore wildlife attractions.",
+      "location": "Loxahatchee, Florida",
+      "activities": [
+        "Observe different animals.",
+        "Explore the safari experience.",
+        "Visit the park's additional attractions."
+      ],
+      "bestTime": "Fall through spring can provide comfortable temperatures\n            for spending time outdoors in Florida."
+    }
+  ]
+}

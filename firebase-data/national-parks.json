@@ -1,0 +1,50 @@
+{
+  "name": "National Parks",
+  "description": "Discover trails, landscapes, and natural wonders.",
+  "destinations": [
+    {
+      "name": "Yellowstone National Park",
+      "description": "Yellowstone National Park is known for its wildlife,\n            geothermal features, mountains, forests, lakes, and\n            outdoor recreation.",
+      "location": "Wyoming, Montana, and Idaho",
+      "activities": [
+        "See geysers and other geothermal features.",
+        "Look for wildlife.",
+        "Explore hiking trails and scenic areas."
+      ],
+      "bestTime": "Late spring through early fall is popular because more\n            roads and visitor areas are accessible."
+    },
+    {
+      "name": "Yosemite National Park",
+      "description": "Yosemite National Park is known for its mountains,\n            waterfalls, valleys, forests, hiking trails, and scenic views.",
+      "location": "California",
+      "activities": [
+        "See Yosemite's waterfalls.",
+        "Explore hiking trails.",
+        "Visit scenic overlooks."
+      ],
+      "bestTime": "Spring is popular for waterfalls, while summer provides\n            access to many areas of the park."
+    },
+    {
+      "name": "Grand Canyon National Park",
+      "description": "Grand Canyon National Park is known for its enormous canyon,\n            scenic overlooks, hiking trails, and colorful rock formations.",
+      "location": "Arizona",
+      "activities": [
+        "Visit scenic overlooks.",
+        "Explore hiking trails.",
+        "Watch the sunrise or sunset."
+      ],
+      "bestTime": "Spring and fall are popular because temperatures are\n            generally more comfortable for outdoor activities."
+    },
+    {
+      "name": "Great Smoky Mountains National Park",
+      "description": "Great Smoky Mountains National Park is known for its\n            mountains, forests, wildlife, hiking trails, and scenic views.",
+      "location": "Tennessee and North Carolina",
+      "activities": [
+        "Explore hiking trails.",
+        "Look for wildlife.",
+        "Visit scenic overlooks."
+      ],
+      "bestTime": "Spring and fall are popular because visitors can experience\n            wildflowers or colorful fall foliage."
+    }
+  ]
+}
